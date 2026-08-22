@@ -1,7 +1,7 @@
 /* ===== قهوجين وصبابين — السكربت ===== */
 
 /* رقم الواتساب — غيّر هذا الرقم فقط لتغيير كل أرقام الواتساب في الموقع */
-const WHATSAPP_NUMBER = '966501234567';
+const WHATSAPP_NUMBER = '966502311695';
 
 /* 1) قائمة الموبايل */
 const navToggle = document.getElementById('navToggle');
